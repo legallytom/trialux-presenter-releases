@@ -4,7 +4,7 @@
 
 # Trialux Presenter
 
-**Trial exhibit presentation for Windows.** Trialux Presenter shows your exhibits to the jury on a second screen while you work from your own: highlight, call out, redact, stamp and point, without the jury ever seeing your menus, notes or the next exhibit.
+**Trial exhibit presentation for Windows.** Trialux Presenter shows your exhibits to the jury on a second screen while you work from your own: highlight, call out, redact, stamp and point, without the jury ever seeing your menus, exhibit list or the next exhibit.
 
 Trialux Presenter was previously called **Trialux**. Your cases, settings and license carry over.
 
@@ -15,7 +15,7 @@ This repository holds **official Trialux Presenter releases and update informati
 ## Download
 
 <!-- release-info:start (updated by release.ps1) -->
-**Latest version: 2.3.4** (November 25, 2026). [Download Trialux-Presenter.exe](https://github.com/legallytom/trialux-presenter-releases/releases/latest/download/Trialux-Presenter.exe) or see the [Releases page](https://github.com/legallytom/trialux-presenter-releases/releases/latest).
+**Latest version: 2.3.5** (November 29, 2026). [Download Trialux-Presenter.exe](https://github.com/legallytom/trialux-presenter-releases/releases/latest/download/Trialux-Presenter.exe) or see the [Releases page](https://github.com/legallytom/trialux-presenter-releases/releases/latest).
 <!-- release-info:end -->
 
 Save **Trialux-Presenter.exe** to your **Desktop** and double-click it there to open Trialux Presenter. On the Desktop it is always one double-click away, and Trialux Presenter can update itself there. No long installation needed. Avoid putting it in Program Files, where Windows won't let it update itself.
@@ -25,7 +25,7 @@ At its first update, the file is renamed to **Trialux Presenter.exe** (a downloa
 ## What it does
 
 - **Present to the jury** on a second display or projector while you keep working on your own screen. Pause, freeze, side-by-side, call-outs and a laser pointer.
-- **Mark up exhibits**: highlighting that snaps to the words, pen, arrows and shapes, redactions, and exhibit stamps in the usual sticker styles.
+- **Mark up exhibits**: highlighting that snaps to the words, freehand drawing, lines, arrows and shapes, redactions, and exhibit stamps in the usual sticker styles.
 - **Organize a case**: exhibit numbers, groups, rulings (admitted or denied, with a warning before a denied exhibit reaches the jury), and search inside every exhibit, including scanned pages.
 - **Documents, photos, audio and video** in one exhibit list.
 - **Export**: marked PDFs, with redacted text removed for good and the rest kept searchable; a Word exhibit list; snapshots of what the jury saw.
