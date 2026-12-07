@@ -26,10 +26,9 @@ At its first update, the file is renamed to **Trialux Presenter.exe** (a downloa
 
 - **Present to the jury** on a second display or projector while you keep working on your own screen. Pause, freeze, side-by-side, call-outs and a laser pointer.
 - **Mark up exhibits**: highlighting that snaps to the words, freehand drawing, lines, arrows and shapes, redactions, and exhibit stamps in the usual sticker styles.
-- **Organize a case**: exhibit numbers, groups, rulings (admitted or denied, with a warning before a denied exhibit reaches the jury), and search inside every exhibit, including scanned pages.
+- **Organize a case**: exhibit numbers, groups, rulings (admitted or denied, with a warning before a denied exhibit reaches the jury), and search within the open exhibit, including scanned pages.
 - **Documents, photos, audio and video** in one exhibit list.
-- **Export**: marked PDFs, with redacted text removed for good and the rest kept searchable; a Word exhibit list; snapshots of what the jury saw.
-
+- **Export**: marked PDFs that keep the rest of the text searchable; a Word exhibit list; snapshots of what the jury saw.
 ## System requirements
 
 - Windows 10 (version 2004 or later) or Windows 11, 64-bit
