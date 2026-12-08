@@ -15,7 +15,7 @@ This repository holds **official Trialux Presenter releases and update informati
 ## Download
 
 <!-- release-info:start (updated by release.ps1) -->
-**Latest version: 2.3.5** (November 29, 2026). [Download Trialux-Presenter.exe](https://github.com/legallytom/trialux-presenter-releases/releases/latest/download/Trialux-Presenter.exe) or see the [Releases page](https://github.com/legallytom/trialux-presenter-releases/releases/latest).
+**Latest version: 2.3.6** (December 7, 2026). [Download Trialux-Presenter.exe](https://github.com/legallytom/trialux-presenter-releases/releases/latest/download/Trialux-Presenter.exe) or see the [Releases page](https://github.com/legallytom/trialux-presenter-releases/releases/latest).
 <!-- release-info:end -->
 
 Save **Trialux-Presenter.exe** to your **Desktop** and double-click it there to open Trialux Presenter. On the Desktop it is always one double-click away, and Trialux Presenter can update itself there. No long installation needed. Avoid putting it in Program Files, where Windows won't let it update itself.
